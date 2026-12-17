@@ -36,3 +36,6 @@ Overview, Growth, Users, Transactions, Districts
 ![Growth](4_growth.png.png)
 ![Districts](5_districts.png)
 ![Top](6_top.png)
+![Overview](1_overview.png)
+![Transaction](2_transactions.png)
+![Users](3_users.png)
